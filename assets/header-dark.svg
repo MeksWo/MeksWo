@@ -1,95 +1,132 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 236" width="1200" height="236" role="img" aria-label="Apmaus — MeksWo">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Apmaus — MeksWo">
   <defs>
-    <linearGradient id="skyDark" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#071324"/>
-      <stop offset="55%" stop-color="#0C2444"/>
-      <stop offset="100%" stop-color="#143D6E"/>
+    <linearGradient id="bgD" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#051021"/>
+      <stop offset="48%" stop-color="#0B2547"/>
+      <stop offset="100%" stop-color="#174E8A"/>
     </linearGradient>
-    <radialGradient id="mistGlow" cx="86%" cy="22%" r="48%">
-      <stop offset="0%" stop-color="#B8DEFA" stop-opacity="0.22"/>
-      <stop offset="55%" stop-color="#4A9CE2" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#071324" stop-opacity="0"/>
+    <radialGradient id="glowD" cx="83%" cy="28%" r="50%">
+      <stop offset="0%" stop-color="#BCE2FE" stop-opacity="0.30"/>
+      <stop offset="45%" stop-color="#4A9CE2" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#051021" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="waveFar" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#164A84" stop-opacity="0.30"/>
-      <stop offset="65%" stop-color="#4A9CE2" stop-opacity="0.34"/>
-      <stop offset="100%" stop-color="#9CD0FA" stop-opacity="0.28"/>
+    <radialGradient id="rippleGlowD" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E5F4FF" stop-opacity="0.40"/>
+      <stop offset="60%" stop-color="#69B7F5" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#174E8A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wave1D" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14447A" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#3E8FD8" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#9CD1FA" stop-opacity="0.34"/>
     </linearGradient>
-    <linearGradient id="waveMid" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0E3462" stop-opacity="0.72"/>
-      <stop offset="60%" stop-color="#1C5EA4" stop-opacity="0.62"/>
-      <stop offset="100%" stop-color="#58A8EB" stop-opacity="0.45"/>
+    <linearGradient id="wave2D" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D315E" stop-opacity="0.78"/>
+      <stop offset="58%" stop-color="#1E62AB" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#60AEED" stop-opacity="0.48"/>
     </linearGradient>
-    <linearGradient id="waveNear" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#061224" stop-opacity="0.92"/>
-      <stop offset="70%" stop-color="#0B2549" stop-opacity="0.88"/>
-      <stop offset="100%" stop-color="#15477F" stop-opacity="0.82"/>
+    <linearGradient id="wave3D" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#051123" stop-opacity="0.94"/>
+      <stop offset="62%" stop-color="#0A2346" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#164A84" stop-opacity="0.82"/>
     </linearGradient>
-    <linearGradient id="crestLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7CC2F8" stop-opacity="0"/>
-      <stop offset="55%" stop-color="#CBE8FE" stop-opacity="0.55"/>
-      <stop offset="88%" stop-color="#FFFFFF" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#B8DEFA" stop-opacity="0.25"/>
+    <linearGradient id="foamD" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7BC2F8" stop-opacity="0"/>
+      <stop offset="48%" stop-color="#CBE7FE" stop-opacity="0.55"/>
+      <stop offset="85%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#B5DDFB" stop-opacity="0.30"/>
     </linearGradient>
-    <linearGradient id="bladeLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+    <linearGradient id="bladeLightD" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="75%" stop-color="#DCEEFF"/>
-      <stop offset="100%" stop-color="#A8D4F8"/>
+      <stop offset="70%" stop-color="#E2F2FF"/>
+      <stop offset="100%" stop-color="#B0D9FA"/>
     </linearGradient>
-    <linearGradient id="bladeRight" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#CBE4FA"/>
-      <stop offset="100%" stop-color="#69AEE8"/>
+    <linearGradient id="bladeShadeD" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C8E3FA"/>
+      <stop offset="100%" stop-color="#60A8E6"/>
     </linearGradient>
-    <linearGradient id="submerged" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#CBE8FE" stop-opacity="0.50"/>
-      <stop offset="100%" stop-color="#4A9CE2" stop-opacity="0"/>
+    <linearGradient id="subBladeD" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#CBE8FE" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#3E8FD8" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="cardClip">
-      <rect width="1200" height="236" rx="16"/>
+    <clipPath id="clipHD">
+      <rect width="1200" height="280" rx="18"/>
     </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
   </defs>
 
-  <g clip-path="url(#cardClip)">
-    <rect width="1200" height="236" fill="url(#skyDark)"/>
-    <rect width="1200" height="236" fill="url(#mistGlow)"/>
+  <g clip-path="url(#clipHD)">
+    <rect width="1200" height="280" fill="url(#bgD)"/>
+    <rect width="1200" height="280" fill="url(#glowD)"/>
+
+    <!-- Flowing atmospheric upper water ribbons (echoing avatar option 2) -->
+    <path d="M 520 52 C 700 30, 880 68, 1200 22" fill="none" stroke="rgba(184,222,250,0.14)" stroke-width="1.4"/>
+    <path d="M 610 88 C 780 62, 950 94, 1200 58" fill="none" stroke="rgba(220,240,255,0.12)" stroke-width="1.1"/>
 
     <!-- Layered serene ocean waves -->
-    <path d="M 0 186 C 220 174, 420 198, 660 178 C 860 162, 1020 152, 1200 162 L 1200 236 L 0 236 Z" fill="url(#waveFar)"/>
-    <path d="M 0 202 C 260 190, 500 212, 760 184 C 930 166, 1070 168, 1200 176 L 1200 236 L 0 236 Z" fill="url(#waveMid)"/>
-    <path d="M 0 202 C 260 190, 500 212, 760 184 C 930 166, 1070 168, 1200 176" fill="none" stroke="url(#crestLine)" stroke-width="1.2"/>
-    <path d="M 0 216 C 300 206, 560 226, 840 198 C 985 184, 1095 190, 1200 196 L 1200 236 L 0 236 Z" fill="url(#waveNear)"/>
-    <path d="M 610 214 C 770 204, 920 184, 1200 196" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1"/>
+    <path d="M 0 218 C 220 202, 430 232, 690 202 C 885 178, 1040 166, 1200 178 L 1200 280 L 0 280 Z" fill="url(#wave1D)"/>
+    <path d="M 0 234 C 260 220, 500 246, 770 210 C 940 188, 1075 190, 1200 200 L 1200 280 L 0 280 Z" fill="url(#wave2D)"/>
+    <path d="M 0 234 C 260 220, 500 246, 770 210 C 940 188, 1075 190, 1200 200" fill="none" stroke="url(#foamD)" stroke-width="1.5"/>
+    <path d="M 0 250 C 310 238, 570 264, 855 228 C 1000 210, 1105 216, 1200 224 L 1200 280 L 0 280 Z" fill="url(#wave3D)"/>
+    <path d="M 560 248 C 750 234, 920 210, 1200 224" fill="none" stroke="rgba(255,255,255,0.32)" stroke-width="1.2"/>
 
-    <!-- Minimalist silver-white sword piercing calm water -->
-    <g transform="translate(1038, 0)">
-      <!-- Concentric ripples -->
-      <ellipse cx="0" cy="178" rx="74" ry="12.5" fill="none" stroke="#9CD0FA" stroke-opacity="0.22" stroke-width="1"/>
-      <ellipse cx="0" cy="178" rx="46" ry="8" fill="none" stroke="#D8EEFF" stroke-opacity="0.45" stroke-width="1.2"/>
-      <ellipse cx="0" cy="178" rx="22" ry="4" fill="none" stroke="#FFFFFF" stroke-opacity="0.80" stroke-width="1.4"/>
+    <!-- Soft ambient glow around entry ripples -->
+    <ellipse cx="998" cy="204" rx="125" ry="26" fill="url(#rippleGlowD)"/>
 
-      <!-- Faint submerged blade reflection -->
-      <polygon points="-2.5,178 2.5,178 0,214" fill="url(#submerged)"/>
+    <!-- Concentric water ripples where sword enters -->
+    <ellipse cx="998" cy="204" rx="92" ry="15" fill="none" stroke="#96CEF9" stroke-opacity="0.24" stroke-width="1.1"/>
+    <ellipse cx="998" cy="204" rx="60" ry="10" fill="none" stroke="#D5ECFE" stroke-opacity="0.50" stroke-width="1.3"/>
+    <ellipse cx="998" cy="204" rx="30" ry="5.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.88" stroke-width="1.6"/>
+
+    <!-- Angled white-silver sword piercing calm water (matching Option 2 avatar) -->
+    <g transform="translate(998, 204) rotate(17)">
+      <!-- Refracted submerged blade & shimmer -->
+      <polygon points="-3.2,0 3.2,0 0,58" fill="url(#subBladeD)"/>
+      <path d="M 6,6 Q 11,16 5,25 Q 11,34 4,44" fill="none" stroke="#BFE3FD" stroke-opacity="0.45" stroke-width="2.2" stroke-linecap="round"/>
 
       <!-- Pommel & grip -->
-      <polygon points="0,34 3.5,39 0,44 -3.5,39" fill="#FFFFFF"/>
-      <rect x="-2.1" y="44" width="4.2" height="27" rx="1.2" fill="#E6F3FF"/>
-      <rect x="0" y="44" width="2.1" height="27" rx="0.8" fill="#B5D8F7"/>
+      <polygon points="0,-166 4.8,-159 0,-152 -4.8,-159" fill="#FFFFFF"/>
+      <rect x="-2.8" y="-152" width="5.6" height="33" rx="1.6" fill="#EDF6FF"/>
+      <rect x="0" y="-152" width="2.8" height="33" rx="1" fill="#AED5F7"/>
 
-      <!-- Slender crossguard -->
-      <path d="M -21 75 Q 0 69 21 75 Q 11 77.5 0 76.5 Q -11 77.5 -21 75 Z" fill="#FFFFFF"/>
-      <path d="M 0 70.5 Q 11 71.5 21 75 Q 11 77.5 0 76.5 Z" fill="#B8DCFA"/>
+      <!-- Crossguard -->
+      <path d="M -27 -115 Q 0 -122 27 -115 Q 14 -111.5 0 -113 Q -14 -111.5 -27 -115 Z" fill="#FFFFFF"/>
+      <path d="M 0 -120 Q 14 -119 27 -115 Q 14 -111.5 0 -113 Z" fill="#A6D1F6"/>
 
-      <!-- Faceted white-silver blade -->
-      <polygon points="-4.2,76.5 0,76.5 0,178 -2.4,178" fill="url(#bladeLeft)"/>
-      <polygon points="0,76.5 4.2,76.5 2.4,178 0,178" fill="url(#bladeRight)"/>
-      <line x1="0" y1="76.5" x2="0" y2="177" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="0.7"/>
+      <!-- Faceted silver-white blade -->
+      <polygon points="-5.4,-113 0,-113 0,0 -3.2,0" fill="url(#bladeLightD)"/>
+      <polygon points="0,-113 5.4,-113 3.2,0 0,0" fill="url(#bladeShadeD)"/>
+      <line x1="0" y1="-113" x2="0" y2="-1" stroke="#FFFFFF" stroke-opacity="0.92" stroke-width="0.9"/>
     </g>
 
-    <!-- Clean Typography -->
-    <text x="64" y="68" fill="#8BC4F4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="0.14em">@MEKSWO</text>
-    <text x="62" y="122" fill="#F8FBFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-0.025em">Apmaus</text>
-    <text x="64" y="158" fill="#B8D8F4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="400">Desktop  ·  Android  ·  Operational Tools  ·  PC Tweaks</text>
+    <!-- Subtle light droplets / mist specks -->
+    <circle cx="952" cy="144" r="1.8" fill="#FFFFFF" fill-opacity="0.72"/>
+    <circle cx="1056" cy="116" r="1.4" fill="#CBE7FE" fill-opacity="0.65"/>
+    <circle cx="1084" cy="164" r="2.0" fill="#FFFFFF" fill-opacity="0.55"/>
+    <circle cx="918" cy="176" r="1.3" fill="#9CD0FA" fill-opacity="0.50"/>
+
+    <!-- Left Typography -->
+    <text x="64" y="68" class="mono" font-size="12.5" font-weight="600" letter-spacing="0.14em" fill="#89C4F4">@MEKSWO</text>
+    <text x="62" y="126" class="sans" font-size="52" font-weight="700" letter-spacing="-0.028em" fill="#F8FBFF">Apmaus</text>
+    <text x="64" y="162" class="sans" font-size="16.5" font-weight="400" fill="#B9D9F5">Desktop  ·  Android  ·  Operational Tools  ·  PC Tweaks</text>
+
+    <!-- Restrained monochrome ice-blue info pills -->
+    <g transform="translate(64, 190)">
+      <rect width="128" height="28" rx="14" fill="rgba(184,222,250,0.10)" stroke="rgba(184,222,250,0.28)" stroke-width="1"/>
+      <text x="64" y="18" text-anchor="middle" class="mono" font-size="11.5" fill="#DCEEFF">7 public repos</text>
+    </g>
+    <g transform="translate(202, 190)">
+      <rect width="170" height="28" rx="14" fill="rgba(184,222,250,0.10)" stroke="rgba(184,222,250,0.28)" stroke-width="1"/>
+      <text x="85" y="18" text-anchor="middle" class="mono" font-size="11.5" fill="#DCEEFF">Kotlin · JS · PowerShell</text>
+    </g>
+    <g transform="translate(382, 190)">
+      <rect width="150" height="28" rx="14" fill="rgba(184,222,250,0.10)" stroke="rgba(184,222,250,0.28)" stroke-width="1"/>
+      <text x="75" y="18" text-anchor="middle" class="mono" font-size="11.5" fill="#DCEEFF">enigmastream.my.id</text>
+    </g>
   </g>
 
-  <rect x="0.75" y="0.75" width="1198.5" height="234.5" rx="15.25" fill="none" stroke="rgba(184,222,250,0.16)" stroke-width="1.2"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="17.25" fill="none" stroke="rgba(184,222,250,0.18)" stroke-width="1.2"/>
 </svg>
