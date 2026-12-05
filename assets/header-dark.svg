@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 236" width="1200" height="236" role="img" aria-label="Apmaus — MeksWo">
+  <defs>
+    <linearGradient id="skyDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071324"/>
+      <stop offset="55%" stop-color="#0C2444"/>
+      <stop offset="100%" stop-color="#143D6E"/>
+    </linearGradient>
+    <radialGradient id="mistGlow" cx="86%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#B8DEFA" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#4A9CE2" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#071324" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="waveFar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#164A84" stop-opacity="0.30"/>
+      <stop offset="65%" stop-color="#4A9CE2" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#9CD0FA" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="waveMid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E3462" stop-opacity="0.72"/>
+      <stop offset="60%" stop-color="#1C5EA4" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#58A8EB" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="waveNear" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#061224" stop-opacity="0.92"/>
+      <stop offset="70%" stop-color="#0B2549" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#15477F" stop-opacity="0.82"/>
+    </linearGradient>
+    <linearGradient id="crestLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7CC2F8" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#CBE8FE" stop-opacity="0.55"/>
+      <stop offset="88%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#B8DEFA" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="bladeLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="75%" stop-color="#DCEEFF"/>
+      <stop offset="100%" stop-color="#A8D4F8"/>
+    </linearGradient>
+    <linearGradient id="bladeRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#CBE4FA"/>
+      <stop offset="100%" stop-color="#69AEE8"/>
+    </linearGradient>
+    <linearGradient id="submerged" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#CBE8FE" stop-opacity="0.50"/>
+      <stop offset="100%" stop-color="#4A9CE2" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect width="1200" height="236" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="236" fill="url(#skyDark)"/>
+    <rect width="1200" height="236" fill="url(#mistGlow)"/>
+
+    <!-- Layered serene ocean waves -->
+    <path d="M 0 186 C 220 174, 420 198, 660 178 C 860 162, 1020 152, 1200 162 L 1200 236 L 0 236 Z" fill="url(#waveFar)"/>
+    <path d="M 0 202 C 260 190, 500 212, 760 184 C 930 166, 1070 168, 1200 176 L 1200 236 L 0 236 Z" fill="url(#waveMid)"/>
+    <path d="M 0 202 C 260 190, 500 212, 760 184 C 930 166, 1070 168, 1200 176" fill="none" stroke="url(#crestLine)" stroke-width="1.2"/>
+    <path d="M 0 216 C 300 206, 560 226, 840 198 C 985 184, 1095 190, 1200 196 L 1200 236 L 0 236 Z" fill="url(#waveNear)"/>
+    <path d="M 610 214 C 770 204, 920 184, 1200 196" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1"/>
+
+    <!-- Minimalist silver-white sword piercing calm water -->
+    <g transform="translate(1038, 0)">
+      <!-- Concentric ripples -->
+      <ellipse cx="0" cy="178" rx="74" ry="12.5" fill="none" stroke="#9CD0FA" stroke-opacity="0.22" stroke-width="1"/>
+      <ellipse cx="0" cy="178" rx="46" ry="8" fill="none" stroke="#D8EEFF" stroke-opacity="0.45" stroke-width="1.2"/>
+      <ellipse cx="0" cy="178" rx="22" ry="4" fill="none" stroke="#FFFFFF" stroke-opacity="0.80" stroke-width="1.4"/>
+
+      <!-- Faint submerged blade reflection -->
+      <polygon points="-2.5,178 2.5,178 0,214" fill="url(#submerged)"/>
+
+      <!-- Pommel & grip -->
+      <polygon points="0,34 3.5,39 0,44 -3.5,39" fill="#FFFFFF"/>
+      <rect x="-2.1" y="44" width="4.2" height="27" rx="1.2" fill="#E6F3FF"/>
+      <rect x="0" y="44" width="2.1" height="27" rx="0.8" fill="#B5D8F7"/>
+
+      <!-- Slender crossguard -->
+      <path d="M -21 75 Q 0 69 21 75 Q 11 77.5 0 76.5 Q -11 77.5 -21 75 Z" fill="#FFFFFF"/>
+      <path d="M 0 70.5 Q 11 71.5 21 75 Q 11 77.5 0 76.5 Z" fill="#B8DCFA"/>
+
+      <!-- Faceted white-silver blade -->
+      <polygon points="-4.2,76.5 0,76.5 0,178 -2.4,178" fill="url(#bladeLeft)"/>
+      <polygon points="0,76.5 4.2,76.5 2.4,178 0,178" fill="url(#bladeRight)"/>
+      <line x1="0" y1="76.5" x2="0" y2="177" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="0.7"/>
+    </g>
+
+    <!-- Clean Typography -->
+    <text x="64" y="68" fill="#8BC4F4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="0.14em">@MEKSWO</text>
+    <text x="62" y="122" fill="#F8FBFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-0.025em">Apmaus</text>
+    <text x="64" y="158" fill="#B8D8F4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="400">Desktop  ·  Android  ·  Operational Tools  ·  PC Tweaks</text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="234.5" rx="15.25" fill="none" stroke="rgba(184,222,250,0.16)" stroke-width="1.2"/>
+</svg>

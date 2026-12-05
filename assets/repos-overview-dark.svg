@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 258" width="1200" height="258" role="img" aria-label="Repository Overview — MeksWo">
+  <defs>
+    <linearGradient id="panelDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#081629"/>
+      <stop offset="100%" stop-color="#0E284B"/>
+    </linearGradient>
+    <linearGradient id="barPrimary" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1D63B0"/>
+      <stop offset="100%" stop-color="#6CB8F6"/>
+    </linearGradient>
+    <linearGradient id="barSecondary" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3A89D8"/>
+      <stop offset="100%" stop-color="#9FD2FC"/>
+    </linearGradient>
+    <linearGradient id="barTertiary" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7CC2F8"/>
+      <stop offset="100%" stop-color="#E2F2FF"/>
+    </linearGradient>
+    <clipPath id="langBarClip">
+      <rect x="648" y="72" width="504" height="10" rx="5"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="258" rx="16" fill="url(#panelDark)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="256.5" rx="15.25" fill="none" stroke="rgba(184,222,250,0.14)" stroke-width="1.2"/>
+
+  <!-- Left Column: Repository Focus -->
+  <text x="48" y="42" class="mono" font-size="11.5" font-weight="600" letter-spacing="0.12em" fill="#7ABBF3">REPOSITORY BREAKDOWN</text>
+  <text x="552" y="42" text-anchor="end" class="mono" font-size="11.5" fill="#8FB3D6">7 public projects</text>
+
+  <!-- Row 1 -->
+  <text x="48" y="80" class="sans" font-size="14.5" font-weight="600" fill="#F4F9FF">Operational Tools &amp; Automation</text>
+  <text x="552" y="80" text-anchor="end" class="mono" font-size="12.5" fill="#CFE7FD">5 repos</text>
+  <rect x="48" y="90" width="504" height="5" rx="2.5" fill="rgba(184,222,250,0.10)"/>
+  <rect x="48" y="90" width="360" height="5" rx="2.5" fill="url(#barPrimary)"/>
+  <text x="48" y="112" class="sans" font-size="12" fill="#8EB0D2">Apps Script · Google Sheets · Client-Side Web · Fonnte Webhook</text>
+
+  <!-- Row 2 -->
+  <text x="48" y="140" class="sans" font-size="14.5" font-weight="600" fill="#F4F9FF">Cross-Platform Media</text>
+  <text x="552" y="140" text-anchor="end" class="mono" font-size="12.5" fill="#CFE7FD">1 repo · 78% of code</text>
+  <rect x="48" y="150" width="504" height="5" rx="2.5" fill="rgba(184,222,250,0.10)"/>
+  <rect x="48" y="150" width="72" height="5" rx="2.5" fill="url(#barSecondary)"/>
+  <text x="48" y="172" class="sans" font-size="12" fill="#8EB0D2">Electron · Node.js · WebGL2 Anime4K · Kotlin · Jetpack Compose · Media3</text>
+
+  <!-- Row 3 -->
+  <text x="48" y="200" class="sans" font-size="14.5" font-weight="600" fill="#F4F9FF">Windows &amp; iGPU Patching</text>
+  <text x="552" y="200" text-anchor="end" class="mono" font-size="12.5" fill="#CFE7FD">1 repo</text>
+  <rect x="48" y="210" width="504" height="5" rx="2.5" fill="rgba(184,222,250,0.10)"/>
+  <rect x="48" y="210" width="72" height="5" rx="2.5" fill="url(#barTertiary)"/>
+  <text x="48" y="232" class="sans" font-size="12" fill="#8EB0D2">Patched DXVK v1.10.3 (C++) · PowerShell Installer · GitHub Actions CI</text>
+
+  <!-- Center Divider -->
+  <line x1="600" y1="30" x2="600" y2="228" stroke="rgba(184,222,250,0.14)" stroke-width="1"/>
+
+  <!-- Right Column: Codebase Languages -->
+  <text x="648" y="42" class="mono" font-size="11.5" font-weight="600" letter-spacing="0.12em" fill="#7ABBF3">LANGUAGE FOOTPRINT</text>
+  <text x="1152" y="42" text-anchor="end" class="mono" font-size="11.5" fill="#8FB3D6">~2.85 MB source</text>
+
+  <!-- Stacked Language Bar (Strictly Blue -> White Palette) -->
+  <g clip-path="url(#langBarClip)">
+    <rect x="648" y="72" width="205" height="10" fill="#1E68B8"/>
+    <rect x="648" y="72" width="504" height="10" fill="none"/>
+    <rect x="855" y="72" width="185" height="10" fill="#58A9EE"/>
+    <rect x="1042" y="72" width="102" height="10" fill="#B5DDFB"/>
+    <rect x="1146" y="72" width="6" height="10" fill="#F8FBFF"/>
+  </g>
+
+  <!-- 2x2 Legend -->
+  <g transform="translate(648, 114)">
+    <circle cx="5" cy="-4.5" r="4.5" fill="#1E68B8"/>
+    <text x="18" y="0" class="sans" font-size="14" font-weight="600" fill="#F4F9FF">JavaScript</text>
+    <text x="228" y="0" text-anchor="end" class="mono" font-size="13" fill="#B8DCFA">40.9%</text>
+    <text x="18" y="19" class="sans" font-size="12" fill="#8EB0D2">Electron, Node.js, Apps Script</text>
+  </g>
+
+  <g transform="translate(924, 114)">
+    <circle cx="5" cy="-4.5" r="4.5" fill="#58A9EE"/>
+    <text x="18" y="0" class="sans" font-size="14" font-weight="600" fill="#F4F9FF">Kotlin</text>
+    <text x="228" y="0" text-anchor="end" class="mono" font-size="13" fill="#B8DCFA">37.0%</text>
+    <text x="18" y="19" class="sans" font-size="12" fill="#8EB0D2">Android, Compose, Media3</text>
+  </g>
+
+  <g transform="translate(648, 170)">
+    <circle cx="5" cy="-4.5" r="4.5" fill="#B5DDFB"/>
+    <text x="18" y="0" class="sans" font-size="14" font-weight="600" fill="#F4F9FF">HTML / CSS</text>
+    <text x="228" y="0" text-anchor="end" class="mono" font-size="13" fill="#B8DCFA">21.0%</text>
+    <text x="18" y="19" class="sans" font-size="12" fill="#8EB0D2">Web UI, Tailwind, Chart.js, Leaflet</text>
+  </g>
+
+  <g transform="translate(924, 170)">
+    <circle cx="5" cy="-4.5" r="4.5" fill="#F8FBFF"/>
+    <text x="18" y="0" class="sans" font-size="14" font-weight="600" fill="#F4F9FF">PowerShell</text>
+    <text x="228" y="0" text-anchor="end" class="mono" font-size="13" fill="#B8DCFA">1.1%</text>
+    <text x="18" y="19" class="sans" font-size="12" fill="#8EB0D2">Installer &amp; DXVK config tooling</text>
+  </g>
+
+  <text x="648" y="230" class="mono" font-size="11" fill="#6D91B5">Aggregated from public repositories on github.com/MeksWo</text>
+</svg>
