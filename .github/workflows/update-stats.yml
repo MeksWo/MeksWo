@@ -20,19 +20,19 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Generate live repository overview SVGs
+      - name: Generate live profile overview and repository cards
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
         run: node scripts/update-profile-stats.mjs
 
-      - name: Commit updated SVGs if changed
+      - name: Commit updated assets and README if changed
         run: |
-          if [ -n "$(git status --porcelain assets/repos-overview-dark.svg assets/repos-overview-light.svg)" ]; then
+          if [ -n "$(git status --porcelain assets/ README.md)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add assets/repos-overview-dark.svg assets/repos-overview-light.svg
-            git commit -m "chore: refresh live repository overview SVGs"
+            git add assets/ README.md
+            git commit -m "chore: refresh live profile overview and repo cards"
             git push
           else
             echo "No changes detected."
