@@ -9,10 +9,10 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/repos-overview-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/repos-overview-light.svg" />
-  <img src="assets/repos-overview-dark.svg" alt="Codebase Analysis and Project Tracks" width="100%" />
+  <img src="assets/repos-overview-dark.svg" alt="Live Repository Overview" width="100%" />
 </picture>
 
-## Flagship & System
+## Selected Projects
 
 <table>
   <tr>
@@ -52,8 +52,6 @@
     </td>
   </tr>
 </table>
-
-## Operational Tools & Automation
 
 <table>
   <tr>
@@ -114,7 +112,9 @@
   </tr>
 </table>
 
-<br />
+<p align="right">
+  <sub><a href="https://github.com/MeksWo?tab=repositories">Lihat semua repository →</a></sub>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />

@@ -18,7 +18,7 @@
     <rect width="1200" height="68" fill="url(#fBgL)"/>
     <path d="M 0 50 C 260 36, 540 60, 840 44 C 990 36, 1105 42, 1200 46 L 1200 68 L 0 68 Z" fill="url(#fWaveL)"/>
     <path d="M 0 50 C 260 36, 540 60, 840 44 C 990 36, 1105 42, 1200 46" fill="none" stroke="rgba(255,255,255,0.80)" stroke-width="1"/>
-    <text x="600" y="30" text-anchor="middle" fill="#0E3462" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.08em">github.com/MeksWo   ·   enigmastream.my.id</text>
+    <text x="600" y="30" text-anchor="middle" fill="#0E3462" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.10em">github.com/MeksWo</text>
   </g>
   <rect x="0.75" y="0.75" width="1198.5" height="66.5" rx="13.25" fill="none" stroke="#C9E0F7" stroke-width="1.2"/>
 </svg>
