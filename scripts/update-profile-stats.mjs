@@ -265,7 +265,7 @@ ${barRows}
   <!-- Bottom Dynamic Languages Strip -->
   <line x1="44" y1="258" x2="1156" y2="258" stroke="${t.divider}" stroke-width="1"/>
   <text x="44" y="284" class="mono" font-size="10.8" font-weight="600" letter-spacing="0.10em" fill="${t.stackLabel}">LANGUAGES</text>
-  <text x="132" y="284" class="mono" font-size="11.5" fill="${t.stackText}">${escapeXml(truncate(langStrip, 118))}</text>
+  <text x="132" y="284" class="mono" font-size="11.5" fill="${t.stackText}">${escapeXml(truncate(langStrip, 104))}</text>
 </svg>
 `;
 }
