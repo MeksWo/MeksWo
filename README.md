@@ -18,20 +18,20 @@
 <table>
   <tr>
     <td width="50%">
-      <a href="https://github.com/MeksWo/Equinox">
+      <a href="https://github.com/MeksWo/solarium-labyrinth">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/cards/repo-1-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="assets/cards/repo-1-light.svg" />
-          <img src="assets/cards/repo-1-dark.svg" alt="Equinox" width="100%" />
+          <img src="assets/cards/repo-1-dark.svg" alt="solarium-labyrinth" width="100%" />
         </picture>
       </a>
     </td>
     <td width="50%">
-      <a href="https://github.com/MeksWo/solarium-labyrinth">
+      <a href="https://github.com/MeksWo/Equinox">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/cards/repo-2-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="assets/cards/repo-2-light.svg" />
-          <img src="assets/cards/repo-2-dark.svg" alt="solarium-labyrinth" width="100%" />
+          <img src="assets/cards/repo-2-dark.svg" alt="Equinox" width="100%" />
         </picture>
       </a>
     </td>
