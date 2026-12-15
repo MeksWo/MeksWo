@@ -18,11 +18,11 @@
 <table>
   <tr>
     <td width="50%">
-      <a href="https://github.com/MeksWo/solarium-labyrinth">
+      <a href="https://github.com/MeksWo/Equinox-Desktop">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/cards/repo-1-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="assets/cards/repo-1-light.svg" />
-          <img src="assets/cards/repo-1-dark.svg" alt="solarium-labyrinth" width="100%" />
+          <img src="assets/cards/repo-1-dark.svg" alt="Equinox-Desktop" width="100%" />
         </picture>
       </a>
     </td>
@@ -38,40 +38,40 @@
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://github.com/MeksWo/rubiks-d4h-solver">
+      <a href="https://github.com/MeksWo/solarium-labyrinth">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/cards/repo-3-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="assets/cards/repo-3-light.svg" />
-          <img src="assets/cards/repo-3-dark.svg" alt="rubiks-d4h-solver" width="100%" />
+          <img src="assets/cards/repo-3-dark.svg" alt="solarium-labyrinth" width="100%" />
         </picture>
       </a>
     </td>
     <td width="50%">
-      <a href="https://github.com/MeksWo/pelagis-drift">
+      <a href="https://github.com/MeksWo/rubiks-d4h-solver">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/cards/repo-4-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="assets/cards/repo-4-light.svg" />
-          <img src="assets/cards/repo-4-dark.svg" alt="pelagis-drift" width="100%" />
+          <img src="assets/cards/repo-4-dark.svg" alt="rubiks-d4h-solver" width="100%" />
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://github.com/MeksWo/typesplice">
+      <a href="https://github.com/MeksWo/pelagis-drift">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/cards/repo-5-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="assets/cards/repo-5-light.svg" />
-          <img src="assets/cards/repo-5-dark.svg" alt="typesplice" width="100%" />
+          <img src="assets/cards/repo-5-dark.svg" alt="pelagis-drift" width="100%" />
         </picture>
       </a>
     </td>
     <td width="50%">
-      <a href="https://github.com/MeksWo/sheetpulse-analytics">
+      <a href="https://github.com/MeksWo/typesplice">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/cards/repo-6-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="assets/cards/repo-6-light.svg" />
-          <img src="assets/cards/repo-6-dark.svg" alt="sheetpulse-analytics" width="100%" />
+          <img src="assets/cards/repo-6-dark.svg" alt="typesplice" width="100%" />
         </picture>
       </a>
     </td>
